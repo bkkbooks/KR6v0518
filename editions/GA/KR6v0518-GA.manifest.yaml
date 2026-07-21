@@ -19,7 +19,7 @@ metadata:
     short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0518_000-GA.yaml, hash: 'sha256:075949505ada1a17d9fc345105accff4ac81b2f88767ea5f6026392785a568d8'}
+  - {seq: 0, filename: KR6v0518_000-GA.yaml, hash: 'sha256:43dd26d72365920ba89752e671e14453f9533f0d05b8f9cf633cf5131938007a'}
   - {seq: 1, filename: KR6v0518_001-GA.yaml, hash: 'sha256:e9edc0c6200b7bd8d238607a8025ea89ee95eee45b918eff15dd18524b692469'}
   - {seq: 2, filename: KR6v0518_002-GA.yaml, hash: 'sha256:f6ab2ccf8124f61e0e7504fb49f6247d01664f70633cbb4223ad2cf1885d0055'}
   - {seq: 3, filename: KR6v0518_003-GA.yaml, hash: 'sha256:62696c8f18c115d260ff47847583198ff4f5005f9d3fceff720ca7e10133d04d'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 7, filename: KR6v0518_007-GA.yaml, hash: 'sha256:a955a9be24bb7d7c0ae88d7c1e17c3ead62b90b0b7977e0194a311a3dac2a3a7'}
   - {seq: 8, filename: KR6v0518_008-GA.yaml, hash: 'sha256:5b7c5d160dfd92ffee65ef6535921efb9243f308e0509f32ef956ec594d22601'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0518_000-GA.markers.yaml, hash: 'sha256:6bba3d25bd97a2881edd7236c9a3ff43a26eb611896f7dfa0e36ad643a5fcf1d'}
+  - {seq: 0, role: markers, filename: assets/KR6v0518_000-GA.markers.yaml, hash: 'sha256:ce1939e59fde6ae03b8a8797c90a11b43cfffdcd09796e11d337ece56b625b73'}
   - {seq: 1, role: markers, filename: assets/KR6v0518_001-GA.markers.yaml, hash: 'sha256:5dc984770041d65ddfa847e33b76b934eb2970f3130d321f4a311895f7c1c4c5'}
   - {seq: 2, role: markers, filename: assets/KR6v0518_002-GA.markers.yaml, hash: 'sha256:ca049170272572f5f55f312892d8c24ea9342fed1d03a643238904a506512b2d'}
   - {seq: 3, role: markers, filename: assets/KR6v0518_003-GA.markers.yaml, hash: 'sha256:ed84a4b33d012d82dc9ba098c7fa8908af828a92a1489f9fe0a9aac3a0f4f6f0'}
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0518_GA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 版本說明
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0518_GA_000-mulu-2
     span:
-    - front
+    - body
     - 540
     - 540
   label: 序
@@ -4669,4 +4669,4 @@ table_of_contents:
   label: 品蓮上人遺藳序
   type: mulu
   level: 1
-hash: sha256:52cf37ef85686562fbacf519a1df657ac1a48a039df12ffdfcdf2bed4e018069
+hash: sha256:9655aeb2e2bdd57998ec0ffa88bde6e51eb6dd2ebb084c66da04579ee9831508
